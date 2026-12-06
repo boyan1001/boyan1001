@@ -25,12 +25,14 @@ I major in computer science and information engineering.
 
 Currently specializing in **backend development**, **speech processing**, **spoken language understanding**, **IoT development**.
 
-## 🎓Education  
+## 🎓Education 
++ Graduate Institute of Networking and Multimedia, National Taiwan University, Taiwan (2027.06 ~ 2029.06)
 + Department of Computer Science and Information Engineering, National Taiwan Normal University, Taiwan (2023.09 ~ 2027.06)
 
 ## 👨‍💻Employment History
++ Undergraduate Researcher | NTNU SMILab (2025.09 ~ now)
 + Teaching Assistant | Data Structures (2026.09 ~ now)
-+ Research Intern | Institute of Information Science, Academia Sinica (2026.06 ~ 2026.08)
++ Research Intern | CKIP Lab, Institute of Information Science, Academia Sinica (2026.06 ~ 2026.08)
 + Teaching Assistant | Data Science in Education Research (2026.03 ~ 2026.06)
 + Machine Learninig Intern of ASCDC in Academia Sinica (2025.02 ~ 2026.02)  
 + Teaching Assistant | Theory of Probability (2025.09 ~ 2025.12)  
